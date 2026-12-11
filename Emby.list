@@ -1,5 +1,7 @@
 #emby
 DOMAIN-KEYWORD,emby
+#云存储服务（R2）‍
+DOMAIN-SUFFIX,cloudflarestorage.com
 
 #守护影院
 DOMAIN-SUFFIX,cn2gias.uk
