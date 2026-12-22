@@ -1,10 +1,5 @@
 # 代理补充列表
 
-#代理Fclaship显示
-DOMAIN-SUFFIX,ipinfo.io
-DOMAIN-SUFFIX,ipwho.is
-DOMAIN-SUFFIX,ipapi.co
-
 # 域名后缀匹配
 #DOMAIN-SUFFIX,wiki.metacubex.one
 #DOMAIN-SUFFIX,docker.com
